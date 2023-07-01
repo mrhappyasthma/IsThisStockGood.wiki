@@ -6,7 +6,9 @@ Below is a list of the data (as of 7/1/2023/) that is fetched, and which service
 
 ## Active APIs
 
-### Yahoo Finance Quote Summary (example URL: https://query1.finance.yahoo.com/v10/finance/quoteSummary/meta?modules=assetProfile)
+### Yahoo Finance Quote Summary
+
+(example URL: https://query1.finance.yahoo.com/v10/finance/quoteSummary/meta?modules=assetProfile)
 
 This appears to be an "unofficial" API from yahoo finance, with many different modules.
 
@@ -26,7 +28,9 @@ As of 7/1/2023, we currently request the following modules, which are used to co
 `netIncome`: The companies "net income", or revenue minus expenses, interest, and tax.
 ```
 
-### StockRow "key stats" (example URL: https://stockrow.com/api/companies/meta/new_key_stats.json)
+### StockRow "key stats"
+
+(example URL: https://stockrow.com/api/companies/meta/new_key_stats.json)
 
 NOTE: We used to use MorningStar for this, and kept `morningstar.py` for historical reasons. But they changed their API structure to make it infeasible to scrape what we did before. 
 
@@ -50,7 +54,9 @@ We also grab some one-off numbers needed for various calculations or other metri
 
 ## Defunct APIs
 
-### Yahoo Finance Quote (example URL: https://query1.finance.yahoo.com/v6/finance/quote?symbols=meta)
+### Yahoo Finance Quote
+
+(example URL: https://query1.finance.yahoo.com/v6/finance/quote?symbols=meta)
 
 NOTE: This API was made private by Yahoo in mid 2023. Currently it is failing and we need to find an alternative
 
@@ -62,7 +68,9 @@ NOTE: This API was made private by Yahoo in mid 2023. Currently it is failing an
 `market cap`: The market capitalization of the stock
 ```
 
-### MorningStar (example URL: https://financials.morningstar.com/finan/financials/getKeyStatPart.html?&t=meta&region=usa&culture=en-US&cur=&order=asc)
+### MorningStar
+
+(example URL: https://financials.morningstar.com/finan/financials/getKeyStatPart.html?&t=meta&region=usa&culture=en-US&cur=&order=asc)
 
 Unused now :'(
 
