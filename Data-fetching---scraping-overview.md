@@ -52,6 +52,19 @@ We also grab some one-off numbers needed for various calculations or other metri
 `debt_equity_ratio` : The most recent quarter's debt-to-equity ratio.
 ```
 
+### MSN Money
+
+NOTE: The MSN Money API uses custom IDs for stocks. So we first make a query to map Ticker -> ID. And then after that, use the ID to make the actual API request to scrape. For example, at the time of this writing `META` stock mapped to ID `a1slm7`.
+
+(example URLs: https://services.bingapis.com/contentservices-finance.csautosuggest/api/v1/Query?query=meta&market=en-us && https://services.bingapis.com/contentservices-finance.financedataservice/api/v1/KeyRatios?stockId=a1slm7)
+
+We use MSN Money for historical PE ratio (price to earnings ratio) data, which is hard to find on the other providers. We calculate the min/max value of the past 5 years of data.
+
+```
+pe_low: The min of the last 5 years of PE ratio data
+pe_high: The max of the last 5 years of PE ratio data
+```
+
 ## Defunct APIs
 
 ### Yahoo Finance Quote
